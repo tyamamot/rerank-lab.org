@@ -36,15 +36,21 @@
 - date: "2026-07"
   authors: Taiga Sasaki, Takehiro Yamamoto, Hiroaki Ohshima and Sumio Fujita
   title: Model Merging as an Alternative to Fine-Tuning on Combined Data for a Multi-Domain Dense Retriever
-  venue: Proceedings of the 2026 ACM Conference on Innovative Concepts and Theories in Information Retrieval (ICTIR 2026), pp.349-355, July 2026.
+  venue: |-
+    Proceedings of the 2026 ACM Conference on Innovative Concepts and Theories in Information Retrieval (ICTIR 2026), pp.349-355, July 2026.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3805713.3820398)
 - date: "2025-12"
   authors: Marino Fujii, Takehiro Yamamoto and Takayuki Yumoto
   title: 'Supplementing Product Reviews: Retrieving Opinions from Products with Similar Attributes'
-  venue: Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.15-30, December 2025.
+  venue: |-
+    Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.15-30, December 2025.
+    [\[author version\]](/papers/fujiiiiWAS2025supplementing.pdf)
 - date: "2025-12"
   authors: Kanako Nakai, Takehiro Yamamoto and Hiroaki Ohshima
   title: Generating Comparative Table by LLM-based Product Review Summarization
-  venue: Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.31-46, December 2025.
+  venue: |-
+    Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.31-46, December 2025.
+    [\[author version\]](/papers/nakaiiiWAS2025generating.pdf)
 - date: "2025-12"
   authors: Naito Yoshihara, Takehiro Yamamoto and Yoshiyuki Shoji
   title: Expanding Aspect Queries into Review Sentence Fragments for Product Comparison via LLM-Generated Synthetic Reviews
@@ -52,7 +58,9 @@
 - date: "2025-12"
   authors: Yilin Wang, Takehiro Yamamoto and Hiroaki Ohshima
   title: Generating Interactive Japanese Puns Based on Phoneme Similarity
-  venue: Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.79-94, December 2025.
+  venue: |-
+    Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.79-94, December 2025.
+    [\[author version\]](/papers/wangiiWAS2025generating.pdf)
 - date: "2025-12"
   authors: Ryota Mibayashi, Takehiro Yamamoto and Hiroaki Ohshima
   title: Japanese Rhyme Generation Based on Mora Similarity and Generation Probability
@@ -61,7 +69,9 @@
 - date: "2025-12"
   authors: Tomoya Fukui, Takehiro Yamamoto and Takayuki Yumoto
   title: Retrieving More Concrete Product Reviews by Query Rewriting with Retrieved Review Concretization
-  venue: Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.180-186, December 2025.
+  venue: |-
+    Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.180-186, December 2025.
+    [\[author version\]](/papers/fukuiiiWAS2025retrieving.pdf)
 - date: "2025-12"
   authors: Akito Nakano, Shio Takidaira, Tsukasa Sawaura, Yoshiyuki Shoji, Takehiro Yamamoto, Yusuke Yamamoto, Hiroaki Ohshima, Kenro Aihara, Noriko Kando
   title: 'Question-Based Viewing with LLM-Powered Personified Characters: A Role-Playing Dialogue System for Perspective-Taking in Museums'
@@ -69,20 +79,28 @@
 - date: "2025-11"
   authors: Taiga Sasaki, Takehiro Yamamoto, Hiroaki Ohshima and Sumio Fujita
   title: Effect of Model Merging in Domain-Specific Ad-hoc Retrieval
-  venue: Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM 2025), pp. 5208-5212, November 2025.
+  venue: |-
+    Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM 2025), pp. 5208-5212, November 2025.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3746252.3760920)
 - date: "2025-08"
   authors: Ken Tobioka, Takehiro Yamamoto and Hiroaki Ohshima
   title: Effects of Response Length on User Search Experience in Spoken Conversational Search
-  venue: Proceedings of the 27th International Conference on Big Data Analytics and Knowledge Discovery (DaWak 2025), pp.231-236, August 2025.
+  venue: |-
+    Proceedings of the 27th International Conference on Big Data Analytics and Knowledge Discovery (DaWak 2025), pp.231-236, August 2025.
+    [\[author version\]](/papers/tobiokaDaWak2025effects.pdf)
 - date: "2024-12"
   authors: Ken Tobioka, Takehiro Yamamoto and Hiroaki Ohshima
   title: Timing of Aspect Suggestion to Encourage Diverse Information Acquisition in Spoken Conversational Search
-  venue: Proceedings of the 2nd International ACM SIGIR Conference on Information Retrieval in the Asia Pacific (SIGIR-AP 2024), pp.145-153, December 2024.
+  venue: |-
+    Proceedings of the 2nd International ACM SIGIR Conference on Information Retrieval in the Asia Pacific (SIGIR-AP 2024), pp.145-153, December 2024.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3673791.3698418)
   award: Best paper shortlisted nominees
 - date: "2024-12"
   authors: Ryota Mibayashi, Toru Urakawa, Dai Takanashi, Kanata Yamagishi, Tomoya Morohoshi, Ryuho Sekikawa, Yasuhiko Nishimura, Yuta Takeuchi, Mina Shibasaki, Hideaki Tamori, Takehiro Yamamoto and Hiroaki Ohshima
   title: Debate Generation System in Japanese Rap Battle Format
-  venue: SIGGRAPH Asia 2024 Real Time Live\!, No. 3, pp. 1-2, December 2024.
+  venue: |-
+    SIGGRAPH Asia 2024 Real Time Live\!, No. 3, pp. 1-2, December 2024.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3681757.3697050)
   award: Best of Show Award
 - date: "2024-03"
   authors: Yuna Morita, Takehiro Yamamoto, Yoshiyuki Shoji, Hiroaki Ohshima, Yusuke Yamamoto, Noriko Kando and Kenro Aihara
@@ -95,7 +113,9 @@
 - date: "2024-03"
   authors: Yuya Tsuda, Takehiro Yamamoto, Hiroaki Ohshima
   title: Mixed Reality Interaction for Product Search Using Whiteboard
-  venue: Proceedings of the 2024 ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR 2024), pp. 396–400, March 2024.
+  venue: |-
+    Proceedings of the 2024 ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR 2024), pp. 396–400, March 2024.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3627508.3638346)
 - date: "2024-02"
   authors: Huu-Long Pham, Ryota Mibayashi, Takehiro Yamamoto, Makoto P. Kato, Yusuke Yamamoto, Yoshiyuki Shoji and Hiroaki Ohshima
   title: Inference-based No-Learning Approach on Pre-trained BERT Model Retrieval
@@ -111,11 +131,15 @@
 - date: "2023-12"
   authors: Yuka Kawada, Takehiro Yamamoto, Hiroaki Ohshima, Yuki Yanagida, Makoto P. Kato and Sumio Fujita
   title: Analyzing Web Search Queries of Before and After Purchase on e-Commerce Site
-  venue: Proceedings of the 25th International Conference on Asia-Pacific Digital Libraries (ICADL 2023), pp. 181-187, December 2023.
+  venue: |-
+    Proceedings of the 25th International Conference on Asia-Pacific Digital Libraries (ICADL 2023), pp. 181-187, December 2023.
+    [\[author version\]](/papers/kawadaICADL2023analyzing.pdf)
 - date: "2023-12"
   authors: Ryo Hagiwara and Takehiro Yamamoto
   title: Web Page Evaluation and Opinion Formation on Controversial Search Topics
-  venue: Proceedings of the 25th International Conference on Asia-Pacific Digital Libraries (ICADL 2023), pp. 188-203, December 2023.
+  venue: |-
+    Proceedings of the 25th International Conference on Asia-Pacific Digital Libraries (ICADL 2023), pp. 188-203, December 2023.
+    [\[author version\]](/papers/hagiwaraICADL2023web.pdf)
   award: Best Student Paper Award
 - date: "2023-12"
   authors: Tomohiro Ishii, Yoshiyuki Shoji, Takehiro Yamamoto, Hiroaki Ohshima, Sumio Fujita and Martin J. Dürst
@@ -136,7 +160,9 @@
 - date: "2023-04"
   authors: Yuki Yanagida, Makoto P. Kato, Yuka Kawada, Takehiro Yamamoto, Hiroaki Ohshima, Sumio Fujita
   title: What Web Search Behaviors Lead to Online Purchase Satisfaction?
-  venue: Proceedings of the 15th ACM Web Science Conference 2023 (WebSci 2023), pp.324-334, April 2023.
+  venue: |-
+    Proceedings of the 15th ACM Web Science Conference 2023 (WebSci 2023), pp.324-334, April 2023.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3578503.3583615)
 - date: "2021-09"
   authors: Yoshiyuki Shoji, Kenro Aihara, Noriko Kando, Yuta Nakashima, Hiroaki Ohshima, Shio Takidaira, Masaki Ueta, Takehiro Yamamoto, Yusuke Yamamoto
   title: 'Museum Experience into a Souvenir: Generating Memorable Postcards from Guide Device Behavior Log'
@@ -144,7 +170,9 @@
 - date: "2021-08"
   authors: Bowen Wang, Liangzhi Li, Yuta Nakashima, Takehiro Yamamoto, Hiroaki Ohshima, Yoshiyuki Shoji, Kenro Aihara, Noriko Kando
   title: Image Retrieval by Hierarchy-aware Deep Hashing Based on Multi-task Learning
-  venue: Proceedings of the 2021 International Conference on Multimedia Retrieval (ICMR 2021), pp.486-490, August 2021.
+  venue: |-
+    Proceedings of the 2021 International Conference on Multimedia Retrieval (ICMR 2021), pp.486-490, August 2021.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3460426.3463586)
 - date: "2021-07"
   authors: Soichiro Hamajima, Takehiro Yamamoto and Hiroaki Ohshima
   title: Investigating Users' Query Formulations in Consumer Health Search
@@ -152,16 +180,22 @@
 - date: "2020-10"
   authors: Makoto P. Kato, Akiomi Nishida, Tomohiro Manabe, Sumio Fujita and Takehiro Yamamoto
   title: What Rankers Can be Statistically Distinguished in Multileaved Comparisons?
-  venue: Proceedings of the 29th ACM International Conference on Information and Knowledge Management (CIKM 2020), pp.2081-2084, October 2020.
+  venue: |-
+    Proceedings of the 29th ACM International Conference on Information and Knowledge Management (CIKM 2020), pp.2081-2084, October 2020.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3340531.3412143)
 - date: "2020-08"
   authors: Yusuke Yamamoto and Takehiro Yamamoto
   title: 'Personalization Finder: A Search Interface for Identifying and Self-controlling Web Search Personalization'
-  venue: Proceedings of the 20th ACM/IEEE on Joint Conference on Digital Libraries (JCDL 2020), pp. 37-46, August 2020.
+  venue: |-
+    Proceedings of the 20th ACM/IEEE on Joint Conference on Digital Libraries (JCDL 2020), pp. 37-46, August 2020.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3383583.3398519)
   award: The Vannevar Bush Best Paper Award
 - date: "2020-07"
   authors: Suppanut Pothirattanachaikul, Takehiro Yamamoto, Yusuke Yamamoto and Masatoshi Yoshikawa
   title: Analyzing the Effects of "People also ask" on Search Behaviors and Beliefs
-  venue: Proceedings of the 31st ACM Conference on Hypertext and Social Media (HT 2020), pp.101-110, July 2020.
+  venue: |-
+    Proceedings of the 31st ACM Conference on Hypertext and Social Media (HT 2020), pp.101-110, July 2020.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3372923.3404786)
 - date: "2020-04"
   authors: Makoto P. Kato, Wiradee Imrattanatrai, Takehiro Yamamoto, Hiroaki Ohshima, Katsumi Tanaka
   title: Context-guided Learning to Rank Entities
@@ -169,13 +203,15 @@
 - date: "2019-12"
   authors: Rabin Maharjan, Koichi Shiraishi, Takehiro Yamamoto, Yusuke Yamamoto, Hiroaki Ohshima
   title: Development of IoT Monitoring Device and Prediction of Daily Life Behavior
-  venue: Proceedings of the 21st International Conference on Information Integration and Web-based Applications & Services (iiWAS 2019), pp.584-588, December 2019.
+  venue: |-
+    Proceedings of the 21st International Conference on Information Integration and Web-based Applications & Services (iiWAS 2019), pp.584-588, December 2019.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3366030.3366123)
 - date: "2019-11"
   authors: Suppanut Pothirattanachaikul, Takehiro Yamamoto, Yusuke Yamamoto and Masatoshi Yoshikawa
   title: Analyzing the Effects of Document's Opinion and Credibility on Search Behaviors and Belief Dynamics
   venue: |-
     Proceedings of the 28th ACM International Conference on Information and Knowledge Management (CIKM 2019), pp.1653-1662, November 2019.
-    [\[preprint\]](/papers/suppanutCIKM2019analyzing.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3357384.3357886)
 - date: "2019"
   authors: Makoto P. Kato, Akiomi Nishida, Tomohiro Manabe, Sumio Fujita, Takehiro Yamamoto
   title: Final Report of the NTCIR-14 OpenLiveQ-2 Task
@@ -185,11 +221,13 @@
   title: Exploring People's Attitudes and Behaviors Toward Careful Information Seeking in Web Search
   venue: |-
     Proceedings of the 27th ACM International Conference on Information and Knowledge Management (CIKM 2018), pp.963-972, October 2018.
-    [\[preprint\]](/papers/yamamotoCIKM2018explore.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3269206.3271799)
 - date: "2018-10"
   authors: Makoto P. Kato, Tomohiro Manabe, Akiomi Nishida, Sumio Fujita, and Takehiro Yamamoto
   title: 'Challenges of Multileaved Comparison in Practice: Lessons from NTCIR-13 OpenLiveQ Task'
-  venue: Proceedings of the 27th ACM International Conference on Information and Knowledge Management (CIKM 2018), pp.1515-1518, October 2018.
+  venue: |-
+    Proceedings of the 27th ACM International Conference on Information and Knowledge Management (CIKM 2018), pp.1515-1518, October 2018.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3269206.3269318)
 - date: "2018-10"
   authors: Ryoma Sato, Hisashi Kashima, and Takehiro Yamamoto
   title: Short-term Precipitation Prediction with Skip-connected PredNet
@@ -197,11 +235,15 @@
 - date: "2018-05"
   authors: Yusuke Yamamoto, Takehiro Yamamoto, Hiroaki Ohshima, and Kawakami Hiroshi
   title: Web Access Literacy Scale to Evaluate How Critically Users Can Browse and Search for Web Information
-  venue: Proceedings of the 10th ACM Conference on Web Science (WebSci 2018), pp.97-106, May 2018.
+  venue: |-
+    Proceedings of the 10th ACM Conference on Web Science (WebSci 2018), pp.97-106, May 2018.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3201064.3201072)
 - date: "2018-03"
   authors: Yusuke Yamamoto and Takehiro Yamamoto
   title: Query Priming for Promoting Critical Thinking in Web Search
-  venue: Proceedings of the 3rd ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR 2018), pp.12-21, March 2018.
+  venue: |-
+    Proceedings of the 3rd ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR 2018), pp.12-21, March 2018.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3176349.3176377)
 - date: "2017-11"
   authors: Shinryo Uchida, Takehiro Yamamoto, Makoto P. Kato, Hiroaki Ohshima, and Katsumi Tanaka
   title: Entity Ranking by Learning and Inferring Pairwise Preferences from User Reviews
@@ -209,23 +251,31 @@
 - date: "2017-08"
   authors: Tomohiro Manabe, Akiomi Nishida, Makoto P. Kato, Takehiro Yamamoto, and Sumio Fujita
   title: A Comparative Live Evaluation of Multileaving Methods on a Commercial cQA Search
-  venue: Proceedings of the 40th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2017), pp.949-952, August 2017.
+  venue: |-
+    Proceedings of the 40th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2017), pp.949-952, August 2017.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3077136.3080687)
 - date: "2017-08"
   authors: Suppanut Pothirattanachaikul, Takehiro Yamamoto, Sumio Fujita, Akira Tajima and Katsumi Tanaka
   title: Mining Alternative Actions from Community Q\&A Corpus for Task-Oriented Web Search
-  venue: Proceedings of the 2017 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2017), pp.607-614, August 2017.
+  venue: |-
+    Proceedings of the 2017 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2017), pp.607-614, August 2017.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3106426.3106461)
 - date: "2017-08"
   authors: Daisuke Kataoka, Makoto P. Kato, Takehiro Yamamoto, Hiroaki Ohshima, Katsumi Tanaka
   title: Context-aware Relevance Feedback over SNS Graph Data
-  venue: Proceedings of the 2017 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2017), pp.823-830, August 2017.
+  venue: |-
+    Proceedings of the 2017 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2017), pp.823-830, August 2017.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3106426.3106527)
 - date: "2016-10"
   authors: Zebang Chen, Takehiro Yamamoto, and Katsumi Tanaka
   title: Query Suggestion for Struggling Search by Struggling Flow Graph
-  venue: Proceedings of the 2016 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2016), pp.224-231, October 2016. [\[preprint\]](/papers/chenWI2016struggling.pdf)
+  venue: Proceedings of the 2016 IEEE/WIC/ACM International Conference on Web Intelligence (WI 2016), pp.224-231, October 2016.
 - date: "2016-07"
   authors: Kazutoshi Umemoto, Takehiro Yamamoto and Katsumi Tanaka
   title: 'ScentBar: A Query Suggestion Interface Visualizing the Amount of Missed Relevant Information for Intrinsically Diverse Search'
-  venue: Proceedings of the 39th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2016), pp.405-414, July 2016.
+  venue: |-
+    Proceedings of the 39th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2016), pp.405-414, July 2016.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2911451.2911546)
 - date: "2016-06"
   authors: Makoto P. Kato, Virgil Pavlu, Tetsuya Sakai, Takehiro Yamamoto and Hajime Morita
   title: 'Two-layered Summaries for Mobile Search: Does the Evaluation Measure Reflect User Preferences?'
@@ -233,7 +283,9 @@
 - date: "2016-04"
   authors: Kazutoshi Umemoto, Takehiro Yamamoto and Katsumi Tanaka
   title: How do Users Handle Inconsistent Information? The Effect of Search Expertise
-  venue: Proceedings of the 31st ACM/SIGAPP Symposium on Applied Computing (SAC 2016), pp.1066-1071, April 2016.
+  venue: |-
+    Proceedings of the 31st ACM/SIGAPP Symposium on Applied Computing (SAC 2016), pp.1066-1071, April 2016.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2851613.2851698)
 - date: "2015-12"
   authors: Jun-Li Lu, Makoto P. Kato, Takehiro Yamamoto, Katsumi Tanaka
   title: Entity Identification on Microblogs by CRF Model with Adaptive Dependency
@@ -242,7 +294,9 @@
 - date: "2014-07"
   authors: Makoto P. Kato, Takehiro Yamamoto, Hiroaki Ohshima, Katsumi Tanaka
   title: Investigating Users’ Query Formulations for Cognitive Search Intents
-  venue: Proceedings of the 37th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2014), pp.567-576, July 2014.
+  venue: |-
+    Proceedings of the 37th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2014), pp.567-576, July 2014.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2600428.2609566)
 - date: "2014-06"
   authors: Shuhei Shogen, Takehiro Yamamoto, Katsumi Tanaka
   title: A Query Suggestion Interface with Features of Queries and Search Results
@@ -250,7 +304,9 @@
 - date: "2014-04"
   authors: Makoto P. Kato, Takehiro Yamamoto, Hiroaki Ohshima, Katsumi Tanaka
   title: 'Cognitive Search Intents Hidden Behind Queries: A User Study on Query Formulations'
-  venue: Proceedings of the 23rd International World Wide Web Conference (WWW 2014), pp. 313–314, April 2014.
+  venue: |-
+    Proceedings of the 23rd International World Wide Web Conference (WWW 2014), pp. 313–314, April 2014.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2567948.2577279)
 - date: "2014"
   authors: Eunggyo Kim, Takehiro Yamamoto, Katsumi Tanaka
   title: Computing Tag-Diversity for Social Image Search
@@ -260,45 +316,61 @@
   title: Leveraging Viewer Comments for Mood Classification of Music Video Clips
   venue: |-
     Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 797-800, July 2013.
-    [\[preprint\]](/papers/yamamotoSIGIR2013leverage.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2484028.2484118)
 - date: "2013-07"
   authors: Makoto P. Kato, Tetsuya Sakai, Takehiro Yamamoto, Mayu Iwata
   title: 'Report from the NTCIR-10 1CLICK-2 Japanese Subtask: Baselines, Upperbounds and Evaluation Robustness'
-  venue: Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 753-756, July 2013.
+  venue: |-
+    Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 753-756, July 2013.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2484028.2484117)
 - date: "2013-07"
   authors: Matthew Ekstrand-Abueg, Virgil Pavlu, Makoto P. Kato, Tetsuya Sakai, Takehiro Yamamoto, Mayu Iwata
   title: Semi-Automatic Nugget Extraction for Japanese One Click Access Evaluation
-  venue: Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 749-752, July 2013.
+  venue: |-
+    Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 749-752, July 2013.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2484028.2484153)
 - date: "2013-07"
   authors: Tetsuya Sakai, Zhicheng Dou, Takehiro Yamamoto, Yiqun Liu, Min Zhang, Makoto P. Kato, Ruihua Song, Mayu Iwata
   title: 'Summary of the NTCIR-10 INTENT-2 Task: Subtopic Mining and Search Result Diversification'
-  venue: Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 761-764, July 2013.
+  venue: |-
+    Proceedings of the 36th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2013), pp. 761-764, July 2013.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2484028.2484104)
 - date: "2013-03"
   authors: Kazutoshi Umemoto, Satoshi Nakamura, Takehiro Yamamoto and Katsumi Tanaka
   title: Predicting Query Reformulation Type from User Behavior
-  venue: Proceedings of the 28th ACM Symposium On Applied Computing (SAC 2013), pp. 85-94, March 2013.
+  venue: |-
+    Proceedings of the 28th ACM Symposium On Applied Computing (SAC 2013), pp. 85-94, March 2013.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2480362.2480534)
 - date: "2012-10"
   authors: Takehiro Yamamoto, Tetsuya Sakai, Mayu Iwata, Yu Chen, Ji-Rong Wen and Katsumi Tanaka
   title: 'The Wisdom of Advertisers: Mining Subgoals via Query Clustering'
   venue: |-
     Proceedings of the 21st ACM Conference on Information and Knowledge Management (CIKM 2012), pp.505-514, October 2012.
-    [\[preprint\]](/papers/yamamotoCIKM2012wisdom.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2396761.2396827)
 - date: "2012-08"
   authors: Mayu Iwata, Tetsuya Sakai, Takehiro Yamamoto, Yu Chen, Ji-Rong Wen and Shojiro Nishio
   title: 'AspecTiles: Tile-based Visualization of Diversified Web Search Results'
-  venue: Proceedings of the 35th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2012), pp. 85-94, August 2012.
+  venue: |-
+    Proceedings of the 35th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2012), pp. 85-94, August 2012.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2348283.2348298)
 - date: "2012-05"
   authors: Kazutoshi Umemoto, Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: Search Intent Estimation from User’s Eye Movements for Supporting Information Seeking
-  venue: Proceedings of the 11th International Working Conference on Advanced Visual Interfaces (AVI 2012), pp. 349-356, May, 2012.
+  venue: |-
+    Proceedings of the 11th International Working Conference on Advanced Visual Interfaces (AVI 2012), pp. 349-356, May, 2012.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2254556.2254624)
 - date: "2011-10"
   authors: Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: Extracting Adjective Facets from Community Q\&A Corpus
-  venue: Proceedings of the 20th ACM Conference on Information and Knowledge Management (CIKM 2011), pp.2021-2024, Oct, 2011 (Poster paper). \[PDF\]
+  venue: |-
+    Proceedings of the 20th ACM Conference on Information and Knowledge Management (CIKM 2011), pp.2021-2024, Oct, 2011 (Poster paper). \[PDF\]
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2063576.2063880)
 - date: "2011-10"
   authors: Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: 'RerankEverything: a reranking interface for exploring search results'
-  venue: Proceedings of the 20th ACM Conference on Information and Knowledge Management (CIKM 2011), pp.1913-1916, Oct, 2011 (Poster paper).
+  venue: |-
+    Proceedings of the 20th ACM Conference on Information and Knowledge Management (CIKM 2011), pp.1913-1916, Oct, 2011 (Poster paper).
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2063576.2063853)
 - date: "2010-08"
   authors: Kosetsu Tsukuda, Takehiro Yamamoto, Satoshi Nakamura, and Katsumi Tanaka
   title: 'Plus One or Minus One: A Method to Browse from an Object to Another Object by Adding or Deleting an Element'
@@ -306,15 +378,21 @@
 - date: "2010-04"
   authors: Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: 'RerankEverything: a reranking interface for browsing search results'
-  venue: Proceedings of the 19th International Conference on World Wide Web (WWW 2010), pp.1209-1210, April 2010.
+  venue: |-
+    Proceedings of the 19th International Conference on World Wide Web (WWW 2010), pp.1209-1210, April 2010.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/1772690.1772878)
 - date: "2010-01"
   authors: Naoto Asahi, Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: Discovering Intermediate Entities from Two Examples by Using Web Search Engine Indices
-  venue: Proceedings of the 4th International Conference on Ubiquitous Information Management and Communication (ICUIMC 2010), Jan 2010.
+  venue: |-
+    Proceedings of the 4th International Conference on Ubiquitous Information Management and Communication (ICUIMC 2010), Jan 2010.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2108616.2108646)
 - date: "2009-11"
   authors: Naoto Asahi, Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: Finding Intermediate Entity between Two Examples on the Web
-  venue: 11th ACM International Workshop on Web Information and Data Management (WIDM 2009), Hong Kong, pp.83-86, Nov. 2009.
+  venue: |-
+    11th ACM International Workshop on Web Information and Data Management (WIDM 2009), Hong Kong, pp.83-86, Nov. 2009.
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/1651587.1651606)
 - date: "2009-10"
   authors: Takehiro Yamamoto, Satoshi Nakamura and Katsumi Tanaka
   title: TermCloud for Enhancing Web Search
@@ -330,7 +408,9 @@
 - date: "2007-11"
   authors: Satoshi Nakamura, Takehiro Yamamoto, Katsumi Tanaka
   title: 'Toward Editable Web Browser: Edit-and-Propagate Operation for Web Browsing'
-  venue: Proceedings of the 9th ACM International Workshop on Web Information and Data Management (WIDM 2007), pp.73-80, Lisbon, Portugal (Nov. 2007).
+  venue: |-
+    Proceedings of the 9th ACM International Workshop on Web Information and Data Management (WIDM 2007), pp.73-80, Lisbon, Portugal (Nov. 2007).
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/1316902.1316915)
 - date: "2007-09"
   authors: Takehiro Yamamoto, Satoshi Nakamura, and Katsumi Tanaka
   title: 'Rerank-By-Example: Efficient Browsing of Web Search Results'

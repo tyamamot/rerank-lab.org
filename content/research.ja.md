@@ -38,7 +38,7 @@ aliases: ["/ja/research/"]
   - **Takehiro Yamamoto**, Yusuke Yamamoto and Sumio Fujita  
     *Exploring People's Attitudes and Behaviors Toward Careful Information Seeking in Web Search*  
     Proceedings of the 27th ACM International Conference on Information and Knowledge Management (CIKM 2018), pp.963-972, October 2018.  
-    [\[preprint\]](/papers/yamamotoCIKM2018explore.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3269206.3271799)
 
 #### 認知バイアスと検索行動の関係理解
 
@@ -53,7 +53,7 @@ aliases: ["/ja/research/"]
   - Suppanut Pothirattanachaikul, **Takehiro Yamamoto**, Yusuke Yamamoto and Masatoshi Yoshikawa  
     *Analyzing the Effects of Document's Opinion and Credibility on Search Behaviors and Belief Dynamics*  
     Proceedings of the 28th ACM International Conference on Information and Knowledge Management (CIKM 2019), pp.1653-1662, November 2019.  
-    [\[preprint\]](/papers/suppanutCIKM2019analyzing.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/3357384.3357886)
 
 #### マルチメディアコンテンツに対するインタラクション技術（2012 〜）
 
@@ -70,7 +70,7 @@ aliases: ["/ja/research/"]
   - **Takehiro Yamamoto**, Tetsuya Sakai, Mayu Iwata, Yu Chen, Ji-Rong Wen and Katsumi Tanaka:  
     *The Wisdom of Advertisers: Mining Subgoals via Query Clustering*  
     Proceedings of the 21st ACM Conference on Information and Knowledge Management (CIKM 2012), pp.505-514, October 2012.  
-    [\[preprint\]](/papers/yamamotoCIKM2012wisdom.pdf)
+    [\[ACM DL\]](https://dl.acm.org/doi/10.1145/2396761.2396827)
 
 #### 検索のためのインタラクション技術（2007 〜）
 
