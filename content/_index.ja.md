@@ -17,6 +17,9 @@ aliases: ["/ja/"]
 
 ### 主な受賞
 
+  - ==Best Student Paper Award==  
+    The 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026  
+    (Momo Kumano, Ken Tobioka and Takehiro Yamamoto: Impact of Response Length on Nugget-Level Stance Distribution in Conversational Search)
   - ==若手功績賞==  
     日本データベース学会, 2026年3月.
   - ==優秀論文賞==  

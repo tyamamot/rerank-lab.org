@@ -15,6 +15,9 @@ Takehiro Yamamoto received the M.S. and Ph.D. degrees in Informatics from Kyoto 
 ### Awards
 
   - ==Best Student Paper Award==  
+    The 13th International Conference on Behavioural and Social Computing (BESC 2026), October 2026  
+    (Momo Kumano, Ken Tobioka and Takehiro Yamamoto: Impact of Response Length on Nugget-Level Stance Distribution in Conversational Search)
+  - ==Best Student Paper Award==  
     The 25th International Conference on Asia-Pacific Digital Libraries (ICADL 2023), December 2023  
     (Ryo Hagiwara and Takehiro Yamamoto: Web Page Evaluation and Opinion Formation on Controversial Search Topics)
   - ==The Vannevar Bush Best Paper Award==  
