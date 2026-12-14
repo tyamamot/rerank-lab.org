@@ -28,7 +28,9 @@
 - date: "2026-10"
   authors: Momo Kumano, Ken Tobioka and Takehiro Yamamoto
   title: Impact of Response Length on Nugget-Level Stance Distribution in Conversational Search
-  venue: Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), pp.182-201, October 2026.
+  venue: |-
+    Proceedings of the 13th International Conference on Behavioural and Social Computing (BESC 2026), pp.182-201, October 2026.
+    [\[arXiv\]](https://arxiv.org/abs/2612.08838)
   award: Best Student Paper Award
 - date: "2026-10"
   authors: Rui Yonemura, Kanako Nakai and Takehiro Yamamoto
@@ -51,7 +53,7 @@
   title: Generating Comparative Table by LLM-based Product Review Summarization
   venue: |-
     Proceedings of the 27th International Conference on Information Integration and Web Intelligence (iiWAS 2025), pp.31-46, December 2025.
-    [\[author version\]](/papers/nakaiiiWAS2025generating.pdf)
+    [\[arXiv\]](https://arxiv.org/abs/2612.08827)
 - date: "2025-12"
   authors: Naito Yoshihara, Takehiro Yamamoto and Yoshiyuki Shoji
   title: Expanding Aspect Queries into Review Sentence Fragments for Product Comparison via LLM-Generated Synthetic Reviews
