@@ -1,6 +1,10 @@
 # 査読付き国際会議論文（英語ページの Papers / Journals にも出る）
 # 新しいものを上に追加。date は並べ替えに使う（YYYY-MM）。書き方は README.md を参照。
 
+- date: "2027-03"
+  authors: Ken Tobioka, Takehiro Yamamoto and Hiroaki Ohshima
+  title: Narrative Search Histories for Resuming Cross-Session Search in Spoken Conversational Search
+  venue: Proceedings of the 2027 ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR 2027), to appear, March 2027.
 - date: "2026-12"
   authors: Naito Yoshihara, Takehiro Yamamoto and Yoshiyuki Shoji
   title: Discovering Minor Product Attributes from Reviews via Attribute-Aware Encoding and Minor-Utility Cluster Ranking
